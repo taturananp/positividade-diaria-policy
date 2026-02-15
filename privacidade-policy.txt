@@ -1,0 +1,19 @@
+1) Coleta de dadosA extensão não coleta, não vende e não compartilha dados pessoais.Não coletamos:
+Nome, e-mail, telefone ou identificadores pessoais
+Histórico de navegação
+Conteúdo das páginas visitadas
+Dados de formulários
+Cookies
+Informações de autenticação
+2) Armazenamento localA extensão armazena apenas configurações locais necessárias para funcionar, como:
+Se a extensão está ativada/desativada
+Intervalo (em minutos)
+Última mensagem exibida (para melhorar a experiência)
+Esses dados ficam armazenados no próprio navegador do usuário via APIs do Chrome (storage) e não são enviados para servidores.3) Acesso à internet (conteúdo das frases)Para exibir as mensagens, a extensão faz uma requisição HTTP para baixar um arquivo de texto com frases no endereço:
+https://raw.githubusercontent.com/...
+Esse acesso é usado somente para obter as frases (TXT).
+A extensão não envia dados do usuário junto nessa requisição.4) Permissões do ChromeA extensão pode solicitar permissões para:
+storage: salvar configurações do usuário
+alarms: agendar a exibição das mensagens no intervalo definido
+tabs / scripting / host permissions: exibir a mensagem (overlay) na aba ativa, em qualquer site compatível
+Essas permissões são usadas exclusivamente para a funcionalidade da extensão.5) Compartilhamento com terceirosA extensão não compartilha dados do usuário com terceiros.6) SegurançaA extensão foi desenvolvida para minimizar acesso e não realizar coleta de dados sensíveis. O conteúdo exibido é limitado às frases obtidas do arquivo TXT configurado.7) Alterações nesta políticaPodemos atualizar esta política para refletir mudanças na extensão. A data de “Última atualização” será ajustada quando ocorrerem alterações.
